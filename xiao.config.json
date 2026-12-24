@@ -2,8 +2,8 @@
   "$schema": "./xiao.config.schema.json",
   "version": 1,
   "site": {
-    "url": "https://example.com",
-    "base": "/",
+    "url": "https://shenyuanol.github.io/xiaostudio-smoke-20261224/",
+    "base": "/xiaostudio-smoke-20261224/",
     "lang": "zh-CN",
     "title": "测试笔记",
     "subtitle": "笔记",
